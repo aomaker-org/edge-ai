@@ -1,0 +1,8 @@
+# Operating Systems & Compute Platforms
+
+Unix: 1969 to Present - The foundational portable operating system
+MS-DOS: 1981 to 2000 - Dominant personal computer command line system
+Windows OS: 1985 to Present - Graphical personal computing standard
+Linux Kernel: 1991 to Present - Open source OS kernel powering clouds and devices
+NeXTSTEP: 1988 to 1997 - Object-oriented OS foundation for modern macOS
+Android: 2008 to Present - Mobile computing operating system

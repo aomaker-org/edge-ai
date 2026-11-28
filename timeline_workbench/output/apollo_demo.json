@@ -1,0 +1,78 @@
+{
+  "title": "Apollo_Space_Program",
+  "description": "Extracted via deterministic pattern matcher.",
+  "metadata": {},
+  "items": [
+    {
+      "id": "item_1_mercuryproject",
+      "name": "Mercury Project",
+      "category": "project",
+      "start_date": "1958-01-01",
+      "end_date": "1963-01-01",
+      "notes": "First human spaceflight program of the US",
+      "metadata": {},
+      "events": []
+    },
+    {
+      "id": "item_2_geminiprogram",
+      "name": "Gemini Program",
+      "category": "project",
+      "start_date": "1961-01-01",
+      "end_date": "1966-01-01",
+      "notes": "Bridge to the Moon, two-astronaut spacecraft",
+      "metadata": {},
+      "events": []
+    },
+    {
+      "id": "item_3_apolloprogram",
+      "name": "Apollo Program",
+      "category": "project",
+      "start_date": "1961-01-01",
+      "end_date": "1972-01-01",
+      "notes": "Landed the first humans on the Moon",
+      "metadata": {},
+      "events": []
+    },
+    {
+      "id": "item_4_skylabstation",
+      "name": "Skylab Station",
+      "category": "person",
+      "start_date": "1973-01-01",
+      "end_date": "1979-01-01",
+      "notes": "America's first space station",
+      "metadata": {},
+      "events": []
+    },
+    {
+      "id": "item_5_spaceshuttleprogram",
+      "name": "Space Shuttle Program",
+      "category": "project",
+      "start_date": "1981-01-01",
+      "end_date": "2011-01-01",
+      "notes": "Reusable orbital spacecraft system",
+      "metadata": {},
+      "events": []
+    },
+    {
+      "id": "item_6_internationalspacestation",
+      "name": "International Space Station",
+      "category": "person",
+      "start_date": "1998-01-01",
+      "end_date": null,
+      "notes": "Continuous human presence in LEO",
+      "metadata": {},
+      "events": []
+    },
+    {
+      "id": "item_7_artemisprogram",
+      "name": "Artemis Program",
+      "category": "project",
+      "start_date": "2017-01-01",
+      "end_date": null,
+      "notes": "Next generation lunar exploration program",
+      "metadata": {},
+      "events": []
+    }
+  ],
+  "relationships": []
+}

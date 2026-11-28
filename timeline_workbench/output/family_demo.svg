@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 372" width="100%" height="100%" style="font-family: 'Georgia', 'Cambria', serif; background-color: #FBF9F5; border: 1px solid #D5CEBE; border-radius: 6px;">
+
+        <defs>
+            <filter id="subtle-shadow" x="-5%" y="-10%" width="110%" height="130%">
+                <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000000" flood-opacity="0.12" />
+            </filter>
+            <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#718096" />
+            </marker>
+            <linearGradient id="ongoing-fade" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="70%" stop-color="#2B5C8F" stop-opacity="1"/>
+                <stop offset="100%" stop-color="#2B5C8F" stop-opacity="0.3"/>
+            </linearGradient>
+        </defs>
+        
+<text x="220" y="42" font-size="24" font-weight="bold" fill="#2C2621" letter-spacing="0.5">Family Chronology &amp; Generations</text>
+<text x="220" y="64" font-size="13" font-style="italic" fill="#6B6258">Extracted via deterministic pattern matcher.</text>
+<g class="grid-lines">
+<line x1="317.1" y1="80" x2="317.1" y2="307" stroke="#E5DFD5" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="317.1" y="74" font-size="12" font-weight="600" fill="#7A6F64" text-anchor="middle">1940</text>
+<text x="317.1" y="324" font-size="12" font-weight="600" fill="#7A6F64" text-anchor="middle">1940</text>
+<line x1="493.6" y1="80" x2="493.6" y2="307" stroke="#E5DFD5" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="493.6" y="74" font-size="12" font-weight="600" fill="#7A6F64" text-anchor="middle">1960</text>
+<text x="493.6" y="324" font-size="12" font-weight="600" fill="#7A6F64" text-anchor="middle">1960</text>
+<line x1="670.0" y1="80" x2="670.0" y2="307" stroke="#E5DFD5" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="670.0" y="74" font-size="12" font-weight="600" fill="#7A6F64" text-anchor="middle">1980</text>
+<text x="670.0" y="324" font-size="12" font-weight="600" fill="#7A6F64" text-anchor="middle">1980</text>
+<line x1="846.5" y1="80" x2="846.5" y2="307" stroke="#E5DFD5" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="846.5" y="74" font-size="12" font-weight="600" fill="#7A6F64" text-anchor="middle">2000</text>
+<text x="846.5" y="324" font-size="12" font-weight="600" fill="#7A6F64" text-anchor="middle">2000</text>
+<line x1="1023.0" y1="80" x2="1023.0" y2="307" stroke="#E5DFD5" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="1023.0" y="74" font-size="12" font-weight="600" fill="#7A6F64" text-anchor="middle">2020</text>
+<text x="1023.0" y="324" font-size="12" font-weight="600" fill="#7A6F64" text-anchor="middle">2020</text>
+</g>
+<line x1="220" y1="84" x2="1120" y2="84" stroke="#A89F91" stroke-width="1.5"/>
+<text x="204" y="124" font-size="13" font-weight="bold" fill="#2C2621" text-anchor="end">Dad</text>
+<text x="204" y="136" font-size="10" fill="#8C8275" text-anchor="end">1933 – Present</text>
+<rect x="259.1" y="110" width="824.8" height="20" fill="#2B5C8F" rx="4" filter="url(#subtle-shadow)"/>
+<polygon points="1083.9,110 1091.9,120.0 1083.9,130" fill="#2B5C8F"/>
+<text x="269.1" y="124" font-size="11" font-weight="600" fill="#FFFFFF" opacity="0.95">93 yrs</text>
+<rect x="20" y="144" width="1160" height="48" fill="#000000" fill-opacity="0.015" rx="3"/>
+<text x="204" y="172" font-size="13" font-weight="bold" fill="#2C2621" text-anchor="end">Fred</text>
+<text x="204" y="184" font-size="10" fill="#8C8275" text-anchor="end">1964 – Present</text>
+<rect x="532.6" y="158" width="551.3" height="20" fill="#2B5C8F" rx="4" filter="url(#subtle-shadow)"/>
+<polygon points="1083.9,158 1091.9,168.0 1083.9,178" fill="#2B5C8F"/>
+<text x="542.6" y="172" font-size="11" font-weight="600" fill="#FFFFFF" opacity="0.95">62 yrs</text>
+<polygon points="532.6,152 537.6,157 532.6,162 527.6,157" fill="#D84315" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="532.6" y="150" font-size="9" font-weight="bold" fill="#742A2A" text-anchor="middle">1964: Born</text>
+<polygon points="971.8,152 976.8,157 971.8,162 966.8,157" fill="#D84315" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="971.8" y="150" font-size="9" font-weight="bold" fill="#742A2A" text-anchor="middle">2014: Son Born</text>
+<polygon points="1070.8,152 1075.8,157 1070.8,162 1065.8,157" fill="#D84315" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="1070.8" y="150" font-size="9" font-weight="bold" fill="#742A2A" text-anchor="middle">2025: Prime Alignment</text>
+<text x="204" y="220" font-size="13" font-weight="bold" fill="#2C2621" text-anchor="end">Wife</text>
+<text x="204" y="232" font-size="10" fill="#8C8275" text-anchor="end">1972 – Present</text>
+<rect x="601.7" y="206" width="482.2" height="20" fill="#2B5C8F" rx="4" filter="url(#subtle-shadow)"/>
+<polygon points="1083.9,206 1091.9,216.0 1083.9,226" fill="#2B5C8F"/>
+<text x="611.7" y="220" font-size="11" font-weight="600" fill="#FFFFFF" opacity="0.95">55 yrs</text>
+<rect x="20" y="240" width="1160" height="48" fill="#000000" fill-opacity="0.015" rx="3"/>
+<text x="204" y="268" font-size="13" font-weight="bold" fill="#2C2621" text-anchor="end">Son</text>
+<text x="204" y="280" font-size="10" fill="#8C8275" text-anchor="end">2014 – Present</text>
+<rect x="971.8" y="254" width="112.1" height="20" fill="#2B5C8F" rx="4" filter="url(#subtle-shadow)"/>
+<polygon points="1083.9,254 1091.9,264.0 1083.9,274" fill="#2B5C8F"/>
+<text x="981.8" y="268" font-size="11" font-weight="600" fill="#FFFFFF" opacity="0.95">13 yrs</text>
+<path d="M 259.1 120.0 Q 370.8 144.0 532.6 168.0" fill="none" stroke="#718096" stroke-width="1.2" stroke-dasharray="4 2" opacity="0.6"/>
+<path d="M 532.6 168.0 Q 727.2 216.0 971.8 264.0" fill="none" stroke="#718096" stroke-width="1.2" stroke-dasharray="4 2" opacity="0.6"/>
+<path d="M 601.7 216.0 Q 761.8 240.0 971.8 264.0" fill="none" stroke="#718096" stroke-width="1.2" stroke-dasharray="4 2" opacity="0.6"/>
+<g class="legend" font-size="11" fill="#5A524A">
+<rect x="220" y="332" width="12" height="12" rx="2" fill="#2B5C8F"/>
+<text x="236" y="342">Person</text>
+</g>
+</svg>

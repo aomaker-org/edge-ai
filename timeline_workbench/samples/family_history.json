@@ -1,0 +1,58 @@
+{
+  "title": "Three Generations Family History",
+  "description": "Family timeline demonstrating prime-age alignments and multi-generational lifespan overlaps.",
+  "items": [
+    {
+      "id": "item_1_dad",
+      "name": "Dad",
+      "category": "person",
+      "start_date": "1933-06-06",
+      "end_date": null,
+      "notes": "Patriarch",
+      "events": [
+        {"id": "ev_dad_b", "name": "Born", "date": "1933-06-06"}
+      ]
+    },
+    {
+      "id": "item_2_fred",
+      "name": "Fred",
+      "category": "person",
+      "start_date": "1964-06-05",
+      "end_date": null,
+      "notes": "Software architect & author",
+      "events": [
+        {"id": "ev_fred_b", "name": "Born", "date": "1964-06-05"},
+        {"id": "ev_fred_prime", "name": "Prime Age 61", "date": "2025-06-05"}
+      ]
+    },
+    {
+      "id": "item_3_wife",
+      "name": "Wife",
+      "category": "person",
+      "start_date": "1972-04-04",
+      "end_date": null,
+      "notes": "Partner",
+      "events": [
+        {"id": "ev_wife_b", "name": "Born", "date": "1972-04-04"},
+        {"id": "ev_wife_prime", "name": "Prime Age 53", "date": "2025-04-04"}
+      ]
+    },
+    {
+      "id": "item_4_son",
+      "name": "Son",
+      "category": "person",
+      "start_date": "2014-03-16",
+      "end_date": null,
+      "notes": "Student",
+      "events": [
+        {"id": "ev_son_b", "name": "Born", "date": "2014-03-16"},
+        {"id": "ev_son_prime", "name": "Prime Age 11", "date": "2025-03-16"}
+      ]
+    }
+  ],
+  "relationships": [
+    {"source_id": "item_1_dad", "target_id": "item_2_fred", "relation_type": "parent-of"},
+    {"source_id": "item_2_fred", "target_id": "item_4_son", "relation_type": "parent-of"},
+    {"source_id": "item_3_wife", "target_id": "item_4_son", "relation_type": "parent-of"}
+  ]
+}

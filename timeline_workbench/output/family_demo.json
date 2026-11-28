@@ -1,0 +1,104 @@
+{
+  "title": "Family Chronology & Generations",
+  "description": "Extracted via deterministic pattern matcher.",
+  "metadata": {},
+  "items": [
+    {
+      "id": "item_1_dad",
+      "name": "Dad",
+      "category": "person",
+      "start_date": "1933-06-06",
+      "end_date": null,
+      "notes": "",
+      "metadata": {},
+      "events": []
+    },
+    {
+      "id": "item_2_fred",
+      "name": "Fred",
+      "category": "person",
+      "start_date": "1964-06-05",
+      "end_date": null,
+      "notes": "",
+      "metadata": {},
+      "events": [
+        {
+          "id": "ev1",
+          "name": "Born",
+          "date": "1964-06-05",
+          "item_id": null,
+          "category": "milestone",
+          "description": "",
+          "metadata": {}
+        },
+        {
+          "id": "ev2",
+          "name": "Son Born",
+          "date": "2014-03-16",
+          "item_id": null,
+          "category": "milestone",
+          "description": "",
+          "metadata": {}
+        },
+        {
+          "id": "ev3",
+          "name": "Prime Alignment",
+          "date": "2025-06-05",
+          "item_id": null,
+          "category": "milestone",
+          "description": "",
+          "metadata": {}
+        }
+      ]
+    },
+    {
+      "id": "item_3_wife",
+      "name": "Wife",
+      "category": "person",
+      "start_date": "1972-04-04",
+      "end_date": null,
+      "notes": "",
+      "metadata": {},
+      "events": []
+    },
+    {
+      "id": "item_4_son",
+      "name": "Son",
+      "category": "person",
+      "start_date": "2014-03-16",
+      "end_date": null,
+      "notes": "",
+      "metadata": {},
+      "events": []
+    }
+  ],
+  "relationships": [
+    {
+      "source_id": "item_1_dad",
+      "target_id": "item_2_fred",
+      "relation_type": "parent-of",
+      "start_date": null,
+      "end_date": null,
+      "notes": "",
+      "metadata": {}
+    },
+    {
+      "source_id": "item_2_fred",
+      "target_id": "item_4_son",
+      "relation_type": "parent-of",
+      "start_date": null,
+      "end_date": null,
+      "notes": "",
+      "metadata": {}
+    },
+    {
+      "source_id": "item_3_wife",
+      "target_id": "item_4_son",
+      "relation_type": "parent-of",
+      "start_date": null,
+      "end_date": null,
+      "notes": "",
+      "metadata": {}
+    }
+  ]
+}
