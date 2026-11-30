@@ -15,6 +15,7 @@ build/
 *.egg-info/
 
 # --- Rust ---
+/target/
 target/
 **/target/
 **/*.rs.bk
@@ -77,6 +78,16 @@ logs/
 *.chunk.*
 tools/bin/
 
+# Transient build caches and archives
+rclone_cache/
+staging_tars/
+*.zip
+
+# Generated MSVC batch scripts
+win11_env/*.bat
+
+# Standalone nested repositories
+clouds-labs/
 
 # --- Heavy Capture Offload Rule ---
 gemini/captures/*.tar.gz

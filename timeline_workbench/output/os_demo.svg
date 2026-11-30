@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 468" width="100%" height="100%" style="font-family: 'Georgia', 'Cambria', serif; background-color: #FBF9F5; border: 1px solid #D5CEBE; border-radius: 6px;">
+
+        <defs>
+            <filter id="subtle-shadow" x="-5%" y="-10%" width="110%" height="130%">
+                <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000000" flood-opacity="0.12" />
+            </filter>
+            <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#718096" />
+            </marker>
+            <linearGradient id="ongoing-fade" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="70%" stop-color="#2B5C8F" stop-opacity="1"/>
+                <stop offset="100%" stop-color="#2B5C8F" stop-opacity="0.3"/>
+            </linearGradient>
+        </defs>
+        
+<text x="220" y="42" font-size="24" font-weight="bold" fill="#2C2621" letter-spacing="0.5">Operating_Systems</text>
+<text x="220" y="64" font-size="13" font-style="italic" fill="#6B6258">Extracted via deterministic pattern matcher.</text>
+<g class="grid-lines">
+<line x1="263.6" y1="80" x2="263.6" y2="403" stroke="#E5DFD5" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="263.6" y="74" font-size="12" font-weight="600" fill="#7A6F64" text-anchor="middle">1970</text>
+<text x="263.6" y="420" font-size="12" font-weight="600" fill="#7A6F64" text-anchor="middle">1970</text>
+<line x1="408.7" y1="80" x2="408.7" y2="403" stroke="#E5DFD5" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="408.7" y="74" font-size="12" font-weight="600" fill="#7A6F64" text-anchor="middle">1980</text>
+<text x="408.7" y="420" font-size="12" font-weight="600" fill="#7A6F64" text-anchor="middle">1980</text>
+<line x1="553.9" y1="80" x2="553.9" y2="403" stroke="#E5DFD5" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="553.9" y="74" font-size="12" font-weight="600" fill="#7A6F64" text-anchor="middle">1990</text>
+<text x="553.9" y="420" font-size="12" font-weight="600" fill="#7A6F64" text-anchor="middle">1990</text>
+<line x1="699.1" y1="80" x2="699.1" y2="403" stroke="#E5DFD5" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="699.1" y="74" font-size="12" font-weight="600" fill="#7A6F64" text-anchor="middle">2000</text>
+<text x="699.1" y="420" font-size="12" font-weight="600" fill="#7A6F64" text-anchor="middle">2000</text>
+<line x1="844.2" y1="80" x2="844.2" y2="403" stroke="#E5DFD5" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="844.2" y="74" font-size="12" font-weight="600" fill="#7A6F64" text-anchor="middle">2010</text>
+<text x="844.2" y="420" font-size="12" font-weight="600" fill="#7A6F64" text-anchor="middle">2010</text>
+<line x1="989.4" y1="80" x2="989.4" y2="403" stroke="#E5DFD5" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="989.4" y="74" font-size="12" font-weight="600" fill="#7A6F64" text-anchor="middle">2020</text>
+<text x="989.4" y="420" font-size="12" font-weight="600" fill="#7A6F64" text-anchor="middle">2020</text>
+</g>
+<line x1="220" y1="84" x2="1120" y2="84" stroke="#A89F91" stroke-width="1.5"/>
+<text x="204" y="124" font-size="13" font-weight="bold" fill="#2C2621" text-anchor="end">Unix</text>
+<text x="204" y="136" font-size="10" fill="#8C8275" text-anchor="end">1969 – Present</text>
+<rect x="249.1" y="110" width="840.5" height="20" fill="#2B5C8F" rx="4" filter="url(#subtle-shadow)"/>
+<polygon points="1089.6,110 1097.6,120.0 1089.6,130" fill="#2B5C8F"/>
+<text x="259.1" y="124" font-size="11" font-weight="600" fill="#FFFFFF" opacity="0.95">58 yrs</text>
+<rect x="20" y="144" width="1160" height="48" fill="#000000" fill-opacity="0.015" rx="3"/>
+<text x="204" y="172" font-size="13" font-weight="bold" fill="#2C2621" text-anchor="end">MS-DOS</text>
+<text x="204" y="184" font-size="10" fill="#8C8275" text-anchor="end">1981 – 2000</text>
+<rect x="423.3" y="158" width="275.8" height="20" fill="#2B5C8F" rx="4" filter="url(#subtle-shadow)"/>
+<text x="433.3" y="172" font-size="11" font-weight="600" fill="#FFFFFF" opacity="0.95">19 yrs</text>
+<text x="204" y="220" font-size="13" font-weight="bold" fill="#2C2621" text-anchor="end">Windows OS</text>
+<text x="204" y="232" font-size="10" fill="#8C8275" text-anchor="end">1985 – Present</text>
+<rect x="481.3" y="206" width="608.3" height="20" fill="#2B5C8F" rx="4" filter="url(#subtle-shadow)"/>
+<polygon points="1089.6,206 1097.6,216.0 1089.6,226" fill="#2B5C8F"/>
+<text x="491.3" y="220" font-size="11" font-weight="600" fill="#FFFFFF" opacity="0.95">42 yrs</text>
+<rect x="20" y="240" width="1160" height="48" fill="#000000" fill-opacity="0.015" rx="3"/>
+<text x="204" y="268" font-size="13" font-weight="bold" fill="#2C2621" text-anchor="end">Linux Kernel</text>
+<text x="204" y="280" font-size="10" fill="#8C8275" text-anchor="end">1991 – Present</text>
+<rect x="568.4" y="254" width="521.2" height="20" fill="#2B5C8F" rx="4" filter="url(#subtle-shadow)"/>
+<polygon points="1089.6,254 1097.6,264.0 1089.6,274" fill="#2B5C8F"/>
+<text x="578.4" y="268" font-size="11" font-weight="600" fill="#FFFFFF" opacity="0.95">36 yrs</text>
+<text x="204" y="316" font-size="13" font-weight="bold" fill="#2C2621" text-anchor="end">NeXTSTEP</text>
+<text x="204" y="328" font-size="10" fill="#8C8275" text-anchor="end">1988 – 1997</text>
+<rect x="524.9" y="302" width="130.6" height="20" fill="#2B5C8F" rx="4" filter="url(#subtle-shadow)"/>
+<text x="534.9" y="316" font-size="11" font-weight="600" fill="#FFFFFF" opacity="0.95">9 yrs</text>
+<rect x="20" y="336" width="1160" height="48" fill="#000000" fill-opacity="0.015" rx="3"/>
+<text x="204" y="364" font-size="13" font-weight="bold" fill="#2C2621" text-anchor="end">Android</text>
+<text x="204" y="376" font-size="10" fill="#8C8275" text-anchor="end">2008 – Present</text>
+<rect x="815.2" y="350" width="274.4" height="20" fill="#2B5C8F" rx="4" filter="url(#subtle-shadow)"/>
+<polygon points="1089.6,350 1097.6,360.0 1089.6,370" fill="#2B5C8F"/>
+<text x="825.2" y="364" font-size="11" font-weight="600" fill="#FFFFFF" opacity="0.95">19 yrs</text>
+<g class="legend" font-size="11" fill="#5A524A">
+<rect x="220" y="428" width="12" height="12" rx="2" fill="#2B5C8F"/>
+<text x="236" y="438">Person</text>
+</g>
+</svg>

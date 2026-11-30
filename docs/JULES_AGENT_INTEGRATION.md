@@ -10,9 +10,9 @@ This specification defines the interop protocols, task sharing formats, and oper
 
 | Agent System | Interface / Access Vector | Configuration Spec File | Handover Protocol |
 | :--- | :--- | :--- | :--- |
-| **Google Jules** | Web UI ([jules.google.com](https://jules.google.com)) / API | [.jules/config.yaml](file:///home/fekerr/src/edge-ai/.jules/config.yaml) | YAML Task Ledger & `make manifest-build` |
-| **GitHub Copilot** | VS Code Extension / GitHub Web | [.github/copilot-instructions.md](file:///home/fekerr/src/edge-ai/.github/copilot-instructions.md) | `.vscode/tasks.json` & Copilot Chat |
-| **AGY Local Assistant** | CLI Launcher (`./agy-next-work.sh`) | [AI.md](file:///home/fekerr/src/edge-ai/AI.md) | `make agy-sync` & `agy/prompts.jsonl` |
+| **Google Jules** | Web UI ([jules.google.com](https://jules.google.com)) / API | [.jules/config.yaml](file:///C:/Users/feker/src/fekerr-dev/.jules/config.yaml) & [Human.md](file:///C:/Users/feker/src/fekerr-dev/Human.md) | YAML Task Ledger & repo visibility |
+| **GitHub Copilot** | VS Code Extension / GitHub Web | [.github/copilot-instructions.md](file:///C:/Users/feker/src/fekerr-dev/.github/copilot-instructions.md) | `.vscode/tasks.json` & Copilot Chat |
+| **AGY Local Assistant** | CLI Launcher (`./agy-next-work.sh`) | [AI.md](file:///C:/Users/feker/src/fekerr-dev/AI.md) & [Human.md](file:///C:/Users/feker/src/fekerr-dev/Human.md) | `make agy-sync` & `agy/prompts.jsonl` |
 
 ---
 

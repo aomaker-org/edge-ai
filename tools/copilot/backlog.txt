@@ -1,0 +1,9 @@
+Backlog - Questions
+Created: 2026-09-14T03:05:36-07:00
+
+Questions:
+1) "Help me understand tokens, quotas, etc." (asked 2026-09-14T01:52:33.954-07:00)
+2) "Want concrete numbers for a specific model/provider or a token-count demo on your text?" (follow-up 2026-09-14T03:05:36.932-07:00)
+
+Notes:
+- Saved in session-state files (not in repository).

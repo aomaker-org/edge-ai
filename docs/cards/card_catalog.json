@@ -1,0 +1,260 @@
+{
+  "version": "1.0.0",
+  "templates": {
+    "TPL-BOX-45X20-V1": {
+      "name": "Standard 45x20 Bordered Box",
+      "description": "Fixed 45 width by 20 height text box with unicode line-art frame",
+      "width": 45,
+      "height": 20,
+      "domain": [
+        "status",
+        "telemetry",
+        "inbox",
+        "issues",
+        "audit"
+      ],
+      "schema_keys": [
+        "header",
+        "content_rows",
+        "footer_border"
+      ]
+    },
+    "TPL-TASK-SUMMARY-V1": {
+      "name": "Task Bus Summary Card",
+      "description": "Structured inbox/agent task summary card",
+      "domain": [
+        "task",
+        "inbox",
+        "agent"
+      ],
+      "schema_keys": [
+        "task_id",
+        "title",
+        "assigned_node",
+        "status"
+      ]
+    },
+    "TPL-TELEMETRY-NODE-V1": {
+      "name": "Node Telemetry Metric Card",
+      "description": "Hardware and host system telemetry metrics",
+      "domain": [
+        "telemetry",
+        "host",
+        "kvm",
+        "mesh"
+      ],
+      "schema_keys": [
+        "node",
+        "uptime",
+        "memory",
+        "load",
+        "storage"
+      ]
+    }
+  },
+  "processed_cards": [
+    {
+      "card_serial": "CRD-261128-435274",
+      "template_serial": "TPL-BOX-45X20-V1",
+      "confidence": 0.95,
+      "title": "Test Status Card Sample",
+      "registered_at_utc": "2026-11-28T01:44:20.680828+00:00",
+      "matcher_metadata": {
+        "matcher": "rule_heuristic",
+        "detected_width": 45,
+        "detected_lines": 20,
+        "local_ai_used": false
+      },
+      "llm_verdict": null,
+      "byte_size": 1135
+    },
+    {
+      "card_serial": "CRD-261128-B2D70A",
+      "template_serial": null,
+      "confidence": 0.0,
+      "title": "Issues Box (fekerr/pods-sleds)",
+      "registered_at_utc": "2026-11-28T01:45:03.325697+00:00",
+      "matcher_metadata": {
+        "matcher": "rule_heuristic",
+        "local_ai_used": false
+      },
+      "llm_verdict": null,
+      "byte_size": 265
+    },
+    {
+      "card_serial": "CRD-261128-A62AB9",
+      "template_serial": "TPL-TASK-SUMMARY-V1",
+      "confidence": 0.75,
+      "title": "Inbox Box (Deprecated Task Bus)",
+      "registered_at_utc": "2026-11-28T01:45:03.326132+00:00",
+      "matcher_metadata": {
+        "matcher": "rule_heuristic",
+        "local_ai_used": false
+      },
+      "llm_verdict": null,
+      "byte_size": 263
+    },
+    {
+      "card_serial": "CRD-261128-76800A",
+      "template_serial": null,
+      "confidence": 0.0,
+      "title": "Mesh Telemetry & Status Box",
+      "registered_at_utc": "2026-11-28T01:45:03.326901+00:00",
+      "matcher_metadata": {
+        "matcher": "rule_heuristic",
+        "local_ai_used": false
+      },
+      "llm_verdict": null,
+      "byte_size": 271
+    },
+    {
+      "card_serial": "CRD-261128-5AE055",
+      "template_serial": null,
+      "confidence": 0.0,
+      "title": "OCI Node Status Box",
+      "registered_at_utc": "2026-11-28T01:45:03.327139+00:00",
+      "matcher_metadata": {
+        "matcher": "rule_heuristic",
+        "local_ai_used": false
+      },
+      "llm_verdict": null,
+      "byte_size": 265
+    },
+    {
+      "card_serial": "CRD-261128-CD5060",
+      "template_serial": null,
+      "confidence": 0.0,
+      "title": "Sleds Status Box",
+      "registered_at_utc": "2026-11-28T01:45:03.327352+00:00",
+      "matcher_metadata": {
+        "matcher": "rule_heuristic",
+        "local_ai_used": false
+      },
+      "llm_verdict": null,
+      "byte_size": 269
+    },
+    {
+      "card_serial": "CRD-261128-55B177",
+      "template_serial": null,
+      "confidence": 0.0,
+      "title": "New Issue in fekerr-dev Box",
+      "registered_at_utc": "2026-11-28T01:45:03.327562+00:00",
+      "matcher_metadata": {
+        "matcher": "rule_heuristic",
+        "local_ai_used": false
+      },
+      "llm_verdict": null,
+      "byte_size": 271
+    },
+    {
+      "card_serial": "CRD-261128-B6FF3D",
+      "template_serial": null,
+      "confidence": 0.0,
+      "title": "CPU Instructions & Local AI Box",
+      "registered_at_utc": "2026-11-28T01:45:03.327774+00:00",
+      "matcher_metadata": {
+        "matcher": "rule_heuristic",
+        "local_ai_used": false
+      },
+      "llm_verdict": null,
+      "byte_size": 247
+    },
+    {
+      "card_serial": "CRD-261128-F1E4FE",
+      "template_serial": null,
+      "confidence": 0.0,
+      "title": "OCI Status & Runtime Audit Box",
+      "registered_at_utc": "2026-11-28T01:45:03.328078+00:00",
+      "matcher_metadata": {
+        "matcher": "rule_heuristic",
+        "local_ai_used": false
+      },
+      "llm_verdict": null,
+      "byte_size": 265
+    },
+    {
+      "card_serial": "CRD-261128-015A02",
+      "template_serial": null,
+      "confidence": 0.0,
+      "title": "MCP Connectivity to OCI Box",
+      "registered_at_utc": "2026-11-28T01:45:03.328313+00:00",
+      "matcher_metadata": {
+        "matcher": "rule_heuristic",
+        "local_ai_used": false
+      },
+      "llm_verdict": null,
+      "byte_size": 271
+    },
+    {
+      "card_serial": "CRD-261128-A5B904",
+      "template_serial": null,
+      "confidence": 0.0,
+      "title": "Token & Context Budget Box",
+      "registered_at_utc": "2026-11-28T01:45:03.328557+00:00",
+      "matcher_metadata": {
+        "matcher": "rule_heuristic",
+        "local_ai_used": false
+      },
+      "llm_verdict": null,
+      "byte_size": 247
+    },
+    {
+      "card_serial": "CRD-261128-B29912",
+      "template_serial": null,
+      "confidence": 0.0,
+      "title": "AGY Quota & Usage Telemetry Box",
+      "registered_at_utc": "2026-11-28T01:45:03.328806+00:00",
+      "matcher_metadata": {
+        "matcher": "rule_heuristic",
+        "local_ai_used": false
+      },
+      "llm_verdict": null,
+      "byte_size": 263
+    },
+    {
+      "card_serial": "CRD-261128-435274",
+      "template_serial": "TPL-BOX-45X20-V1",
+      "confidence": 0.95,
+      "title": "Test Status Card Sample",
+      "registered_at_utc": "2026-11-28T01:46:10.104095+00:00",
+      "matcher_metadata": {
+        "matcher": "rule_heuristic",
+        "detected_width": 45,
+        "detected_lines": 20,
+        "local_ai_used": false
+      },
+      "llm_verdict": null,
+      "byte_size": 1135
+    },
+    {
+      "card_serial": "CRD-261128-AAB1C7",
+      "template_serial": "TPL-BOX-45X20-V1",
+      "confidence": 0.95,
+      "title": "PR #99 Merged & Issue #98 Closed",
+      "registered_at_utc": "2026-11-28T01:46:39.549749+00:00",
+      "matcher_metadata": {
+        "matcher": "rule_heuristic",
+        "detected_width": 45,
+        "detected_lines": 19,
+        "local_ai_used": false
+      },
+      "llm_verdict": null,
+      "byte_size": 1071
+    },
+    {
+      "card_serial": "CRD-261128-D1C485",
+      "template_serial": "TPL-BOX-45X20-V1",
+      "confidence": 0.95,
+      "title": "Card Creation Scan & Registry Audit",
+      "registered_at_utc": "2026-11-28T07:16:50.668101+00:00",
+      "matcher_metadata": {
+        "matcher": "rule_heuristic",
+        "detected_width": 45,
+        "detected_lines": 16,
+        "local_ai_used": false
+      },
+      "llm_verdict": null,
+      "byte_size": 909
+    }
+  ]
+}
