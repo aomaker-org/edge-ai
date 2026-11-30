@@ -1,0 +1,56 @@
+# ==============================================================================
+# PowerShell 7 Core Startup Profile Script
+# File Location: $PROFILE (Microsoft.PowerShell_profile.ps1)
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# STEP 1: Set the Default Working Directory
+# ------------------------------------------------------------------------------
+# 'Set-Location' is the official PowerShell cmdlet equivalent to 'cd' or 'chdir'.
+# The '-Path' parameter explicitly tells PowerShell where to move the terminal 
+# cursor upon launching a new shell session.
+# If the directory does not exist, 'Test-Path' ensures PowerShell doesn't throw 
+# a noisy red error on startup.
+
+$DefaultDirectory = "C:\Users\feker\src\fekerr-dev"
+
+if (Test-Path -Path $DefaultDirectory) {
+    Set-Location -Path $DefaultDirectory
+} else {
+    Write-Host "[!] Default path not found: $DefaultDirectory" -ForegroundColor Yellow
+}
+
+
+# ------------------------------------------------------------------------------
+# STEP 2: Customize the Interactive Terminal Prompt
+# ------------------------------------------------------------------------------
+# In PowerShell, the prompt displayed on every line is controlled by a special 
+# built-in function named 'prompt'.
+# 
+# Using 'function global:prompt' explicitly defines this function in the Global 
+# scope so every sub-shell or module inherits it.
+# 
+# Whichever string value this function returns is what gets printed as your 
+# command prompt line.
+
+function global:prompt {
+    # '$executionContext' is an automatic built-in PowerShell object that holds 
+    # engine execution state.
+    # '$executionContext.SessionState.Path.CurrentLocation' dynamically retrieves 
+    # the current path string (e.g., C:\Users\feker\src\fekerr-dev).
+    
+    $CurrentPath = $executionContext.SessionState.Path.CurrentLocation
+
+    # Return the formatted string for the command line interface:
+    "PS $CurrentPath> "
+}
+
+
+# ------------------------------------------------------------------------------
+# STEP 3: Display Startup Banner
+# ------------------------------------------------------------------------------
+# 'Write-Host' outputs text directly to the console host screen.
+# '-ForegroundColor' applies colored text formatting without polluting 
+# pipeline output stream data.
+
+Write-Host ">>> Clean PowerShell 7 Session Initialized [No Profile Bloat]" -ForegroundColor Cyan

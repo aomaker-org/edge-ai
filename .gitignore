@@ -84,3 +84,7 @@ staging_tars/
 
 # Generated MSVC batch scripts
 win11_env/*.bat
+
+# Standalone nested repositories
+clouds-labs/
+

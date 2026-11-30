@@ -1,0 +1,26 @@
+Session status — Copilot CLI (260826)
+Generated: 2026-08-26T20:22:54-07:00
+
+Actions performed in this session:
+- Read C:\Users\feker\.copilot\settings.json; found top-level "session" key; user elected to keep it.
+- Stored user memory: plan for private "copilot" repo and local core12/ folder.
+- Scanned repository for Copilot/AI docs (AI.md, .github/copilot-instructions.md, docs/, learning/).
+- Created docs\COPILOT_TODO.md with backlog and ingestion task.
+- Installed Python package 'uv' (user-site) and ran tools\generate_ingestion_report.py.
+- Generated logs\ingestion_reports\ingestion_report_260825_0734_001.md and JSON.
+- Updated docs\COPILOT_TODO.md with ingestion report link and AGY quota note.
+- Created GitHub issue #14: "Investigate failing unit tests: 13 fail, 1 timeout" (https://github.com/aomaker-org/edge-ai/issues/14).
+  - Added triage checklist and Copilot-CLI attribution as a comment.
+- Exported per-session usage CSV: logs\usage_summary_260826_1118.csv and referenced it in issue #14.
+
+Findings & notes:
+- Active branch during ingestion: feature/win11-native-build-config.
+- Unit tests: 13 failing, 1 timeout — triage recommended before merging.
+- /dev/null exceptions are registered in docs/PIPE_TO_NULL_EXCEPTIONS.md; timestamping standard enforced.
+
+Next suggested actions:
+1) Triage failing tests (run targeted tests, collect logs in logs/tests/, attach to issue #14).
+2) Decide retention/removal plan for settings.json "session" key; record rationale in docs/COPILOT_TODO.md.
+3) When AGY quota is available, run make agy-sync and add telemetry sync to the workflow.
+
+Saved by: GitHub Copilot CLI

@@ -1,0 +1,131 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=1.5cm]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage{xcolor}
+\usepackage{tcolorbox}
+\usepackage{tabularx}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+
+\definecolor{cardbg}{HTML}{F8FAFC}
+\definecolor{cardframe}{HTML}{CBD5E1}
+\definecolor{headblue}{HTML}{1E293B}
+\definecolor{tagblue}{HTML}{0284C7}
+\definecolor{taggreen}{HTML}{16A34A}
+\definecolor{metriclbl}{HTML}{64748B}
+\definecolor{metricval}{HTML}{0F172A}
+
+\tcbuselibrary{skins,raster}
+
+\tcbset{
+    telemetrycard/.style={
+        enhanced,
+        colback=cardbg,
+        colframe=cardframe,
+        arc=3mm,
+        boxrule=1pt,
+        left=10pt, right=10pt, top=10pt, bottom=10pt,
+        shadow={1mm}{-1mm}{0mm}{black!10}
+    }
+}
+
+\begin{document}
+\begin{center}
+    {\LARGE \textbf{HQ Fleet Telemetry \& Mesh Status}} \\[4pt]
+    {\color{metriclbl} \today}
+\end{center}
+\vspace{10pt}
+
+\begin{tcbraster}[raster columns=1, raster equal height]
+
+\begin{tcolorbox}[telemetrycard]
+\begin{minipage}{\textwidth}
+    {\large \textbf{\color{headblue}ws-core12-01 (Host Local Primary)}}
+ \\
+    {\small \color{metriclbl} Model: 12th Gen Intel Core i7-1255U (10C / 12T)}
+
+\end{minipage}
+\vspace{6pt}
+\hrule
+\vspace{6pt}
+
+\begin{tabularx}{\textwidth}{@{}l X r@{}}
+
+    {\color{metriclbl} \textbf{CPU Utilization}} & : 18.2 \% & \\
+    {\color{metriclbl} \textbf{Core Thermal}} & : 45.8 $^\circ$C & \\
+    {\color{metriclbl} \textbf{Host Drive C}} & : 104.8 GB Free & \\
+    {\color{metriclbl} \textbf{WireGuard Mesh}} & : 10.99.0.12 (Active) & \\
+    {\color{metriclbl} \textbf{Inference Engine}} & : Ollama v0.5.4 (127.0.0.1:11434) & \\
+    {\color{metriclbl} \textbf{Active Sleds}} & : bear-sled (Standby) & \\
+    {\color{metriclbl} \textbf{Status}} & : Healthy / Mesh Active & \\
+\end{tabularx}
+
+\vspace{6pt}
+
+\colorbox{tagblue!15}{\small \textbf{\color{tagblue} NOMINAL}} 
+\colorbox{tagblue!15}{\small \textbf{\color{tagblue} CHILLED}} 
+
+
+\end{tcolorbox}
+\vspace{6pt}
+
+\begin{tcolorbox}[telemetrycard]
+\begin{minipage}{\textwidth}
+    {\large \textbf{\color{headblue}ws-core11-01 (Remote Proximity LAN)}}
+ \\
+    {\small \color{metriclbl} Model: 11th Gen Intel Core i7-1165G7 (4C / 8T)}
+
+\end{minipage}
+\vspace{6pt}
+\hrule
+\vspace{6pt}
+
+\begin{tabularx}{\textwidth}{@{}l X r@{}}
+
+    {\color{metriclbl} \textbf{CPU Utilization}} & : 8.4 \% & \\
+    {\color{metriclbl} \textbf{Core Thermal}} & : 44.2 $^\circ$C & \\
+    {\color{metriclbl} \textbf{Host Drive C}} & : 159.4 GB Free & \\
+    {\color{metriclbl} \textbf{WireGuard Mesh}} & : 10.99.0.11 (Active / 50ms) & \\
+    {\color{metriclbl} \textbf{Inference Offload}} & : Ollama v0.5.4 (AVX-512 Ready) & \\
+    {\color{metriclbl} \textbf{Status}} & : Online / Worker Standby & \\
+\end{tabularx}
+
+\vspace{6pt}
+
+\colorbox{tagblue!15}{\small \textbf{\color{tagblue} LOW LOAD}} 
+\colorbox{tagblue!15}{\small \textbf{\color{tagblue} ICE COLD}} 
+
+
+\end{tcolorbox}
+\vspace{6pt}
+
+\begin{tcolorbox}[telemetrycard]
+\begin{minipage}{\textwidth}
+    {\large \textbf{\color{headblue}oci-gateway (Cloud Bastion \& Mesh Relay)}}
+ \\
+    {\small \color{metriclbl} Model: Oracle Cloud A1.Flex (ARM64 Ampere)}
+
+\end{minipage}
+\vspace{6pt}
+\hrule
+\vspace{6pt}
+
+\begin{tabularx}{\textwidth}{@{}l X r@{}}
+
+    {\color{metriclbl} \textbf{Load Average}} & : 0.18, 0.45, 0.52 & \\
+    {\color{metriclbl} \textbf{Memory Used}} & : 4.8 GB / 12.0 GB & \\
+    {\color{metriclbl} \textbf{WireGuard Mesh}} & : 10.99.0.1 (Relay Active / 23ms) & \\
+    {\color{metriclbl} \textbf{Mesh Peers}} & : core12, core11 Connected & \\
+    {\color{metriclbl} \textbf{Status}} & : Nominal / Always-Free Safeguards Active & \\
+\end{tabularx}
+
+\vspace{6pt}
+
+\colorbox{tagblue!15}{\small \textbf{\color{tagblue} STEADY}} 
+
+
+\end{tcolorbox}
+\vspace{6pt}
+
+\end{tcbraster}
+\end{document}
