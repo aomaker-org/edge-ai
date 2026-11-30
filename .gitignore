@@ -16,6 +16,8 @@ build/
 
 # --- Rust ---
 /target/
+target/
+**/target/
 **/*.rs.bk
 
 # Tracking dependencies, so keeping Cargo.lock
@@ -76,7 +78,6 @@ logs/
 *.chunk.*
 tools/bin/
 
-
 # Transient build caches and archives
 rclone_cache/
 staging_tars/
@@ -88,3 +89,9 @@ win11_env/*.bat
 # Standalone nested repositories
 clouds-labs/
 
+# --- Heavy Capture Offload Rule ---
+gemini/captures/*.tar.gz
+gemini/captures/*.zip
+
+# Local workspace indexes and transient build outputs
+manifest.json
